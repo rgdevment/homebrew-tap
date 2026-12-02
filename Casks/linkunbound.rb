@@ -1,11 +1,11 @@
 cask "linkunbound" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "2.13.0"
-  sha256 arm:   "469f19cd9aff7dabbd31a63285c34563155088d0e4e361434aa901a6e4aa2210",
-         intel: "5c1422e4d70cfa1a3f9c43b7d845e62278155f25384160592aa84c7feae7b961"
+  version "2.14.0"
+  sha256 arm:   "05ba66a25624e4db7063f7077e809fce07aa89bddff6e496379ab168cee1df7d",
+         intel: "77b0933ed574c940a8b1dea486d9df79b61b8aef6d06d5c787240088f6c3b760"
 
-  url "https://github.com/rgdevment/LinkUnbound/releases/download/v2.13.0/linkunbound-installer-2.13.0-macos-#{arch}.dmg"
+  url "https://github.com/rgdevment/LinkUnbound/releases/download/v2.14.0/linkunbound-installer-2.14.0-macos-#{arch}.dmg"
   name "LinkUnbound"
   desc "Browser picker that asks which browser opens each link"
   homepage "https://www.linkunbound.app"
