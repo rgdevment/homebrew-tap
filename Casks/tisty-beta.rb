@@ -1,9 +1,9 @@
 cask "tisty-beta" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "1.52.0-rc.2"
-  sha256 arm:   "882360b52d443fc75f642b55b85c8184ff4e9c2a72d39cf0e8ff4ed07390a053",
-         intel: "5c3c304864ea8b87a7ae65982aede3f48cbbb017ef44a2d3468bae5b095210bf"
+  version "1.52.0-rc.3"
+  sha256 arm:   "098d022872021b8e27d871dca7d87fd7bf7164e142e8213f02c2dc7ca8f651be",
+         intel: "85dd7a7183f12b28eecf267bf2a8bc9127c5b3690c5904576a03c7393ef9900b"
 
   url "https://github.com/rgdevment/Tisty/releases/download/v#{version}/tisty-installer-#{version}-macos-#{arch}.dmg"
   name "Tisty"
