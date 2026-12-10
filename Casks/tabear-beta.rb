@@ -1,11 +1,11 @@
 cask "tabear-beta" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "2.19.0-rc.1"
-  sha256 arm:   "6e16b6bf3d654d98d2f13568a387f673af6168d3a9cb8f71b5a9184f16f031c2",
-         intel: "a6ce19a08c5eb12c2224ed82d2babebd2f3eb5fe90c7bb53032757ba0215952e"
+  version "2.19.0-rc.2"
+  sha256 arm:   "d7e8ba4f66fbca92b3f6d0f54f72e8c11b76ca89261fa5ee3c34340135194fec",
+         intel: "01e79a89867e1a1c8e77e6ede8913d8c0e9e5ca17f9e015009061ccd81835373"
 
-  url "https://github.com/rgdevment/LinkUnbound/releases/download/v2.19.0-rc.1/tabear-installer-2.19.0-rc.1-macos-#{arch}.dmg"
+  url "https://github.com/rgdevment/LinkUnbound/releases/download/v2.19.0-rc.2/tabear-installer-2.19.0-rc.2-macos-#{arch}.dmg"
   name "Tabear"
   name "LinkUnbound"
   desc "Browser picker that asks which browser opens each link (beta)"
