@@ -1,11 +1,11 @@
 cask "copanda" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "3.14.3"
-  sha256 arm:   "8e173a62b589aed46652ed547e07b575e6ba219ace0b4edc8cab1e545899ac64",
-         intel: "74571b4f355de0ad535a19ce494f800f19437b016835e8b9d2a51480b6ada40c"
+  version "3.14.4"
+  sha256 arm:   "4538b3b7145ee423672c35de3ce97d3ad2a28adf7cd6f1a4becac576a5edb1ea",
+         intel: "619df6225086ab177e58b3e135094c10c79e7dd047ee02fbd35115de3aa10e51"
 
-  url "https://github.com/rgdevment/CopyPaste/releases/download/v3.14.3/copanda-installer-3.14.3-macos-#{arch}.dmg"
+  url "https://github.com/rgdevment/CopyPaste/releases/download/v3.14.4/copanda-installer-3.14.4-macos-#{arch}.dmg"
   name "CoPanda"
   name "CopyPaste"
   desc "Clipboard history that stays on your machine"
